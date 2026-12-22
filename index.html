@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro-Calculator - Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <header class="topbar">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <span>Pro<span class="brand-highlight">Calculator</span></span>
+            </div>
+
+            <button id="themeToggle" class="theme-btn"
+                aria-label="Switch theme">☀</button>
+        </header>
+
+        <section class="calculator-layout">
+
+            <div class="calculator">
+                <div class="calculator-heading">
+                    <div>
+                        <p class="eyebrow">SMART CALCULATOR</p>
+                        <h1>Calculator</h1>
+                    </div>
+                </div>
+
+                <div class="display-area">
+                    <div id="previousDisplay" class="previous-display"></div>
+                    <input type="text" id="display"
+                        placeholder="0" readonly aria-label="Calculator display">
+                </div>
+
+                
+                
+
+
+<div class="buttons">
+
+    <button class="function" onclick="clearDisplay()">AC</button>
+    <button class="function" onclick="deleteLast()">DEL</button>
+    <button class="function" onclick="appendValue('%')">%</button>
+    <button class="operator" onclick="appendValue('/')">÷</button>
+
+    <button onclick="appendValue('7')">7</button>
+    <button onclick="appendValue('8')">8</button>
+    <button onclick="appendValue('9')">9</button>
+    <button class="operator" onclick="appendValue('*')">×</button>
+
+    <button onclick="appendValue('4')">4</button>
+    <button onclick="appendValue('5')">5</button>
+    <button onclick="appendValue('6')">6</button>
+    <button class="operator" onclick="appendValue('-')">−</button>
+
+    <button onclick="appendValue('1')">1</button>
+    <button onclick="appendValue('2')">2</button>
+    <button onclick="appendValue('3')">3</button>
+    <button class="operator" onclick="appendValue('+')">+</button>
+
+    <button onclick="appendValue('0')">0</button>
+    <button onclick="appendValue('.')">.</button>
+    <button class="equal" onclick="calculate()">=</button>
+
+</div>
+
+
+
+
+
+                <p class="keyboard-hint">
+                    Tip: You can also use your keyboard
+                </p>
+            </div>
+
+            <aside class="history-panel">
+                <div class="history-heading">
+                    <div>
+                        <p class="eyebrow">YOUR ACTIVITY</p>
+                        <h2>History</h2>
+                    </div>
+                    <button id="clearHistory" class="clear-history">
+                        Clear
+                    </button>
+                </div>
+
+                <div id="historyList" class="history-list">
+                    <p class="empty-history">No calculations yet.</p>
+                </div>
+            </aside>
+
+        </section>
+
+        <footer>
+            <p>© 2026 CalcPro. Built with HTML, CSS & JavaScript.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
